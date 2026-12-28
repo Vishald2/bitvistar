@@ -10,38 +10,14 @@ export const metadata = {
 export default function EventsPage() {
     return (
         <main>
-            <section className="bg-slate-950 py-20 text-white sm:py-24">
-                <Container>
-                    <div className="mx-auto max-w-3xl text-center">
-                        <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-blue-300">
-                            Learn • Build • Grow
-                        </p>
-                        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-                            Events &amp; Workshops
-                        </h1>
-                        <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg">
-                            Practical, guided learning experiences designed to help
-                            individuals and businesses explore technology and put it to use.
-                        </p>
-                    </div>
-                </Container>
-            </section>
-
-            <section id="upcoming" className="scroll-mt-8 py-16 sm:py-20">
+            <section id="upcoming" className="scroll-mt-8 py-8 sm:py-10">
                 <Container>
                     <div className="mb-10 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
                         <div>
-                            <p className="text-sm font-semibold uppercase tracking-wider text-blue-600">
-                                What's coming up
-                            </p>
                             <h2 className="mt-2 text-3xl font-bold text-gray-900">
-                                Upcoming Events
+                                You Can Code
                             </h2>
                         </div>
-                        <p className="max-w-xl text-sm leading-6 text-gray-600">
-                            Join a practical session, learn something new and leave
-                            with skills you can continue using.
-                        </p>
                     </div>
 
                     <article className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
