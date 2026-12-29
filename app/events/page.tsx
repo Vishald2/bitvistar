@@ -58,9 +58,13 @@ export default function EventsPage() {
                                     <li>• GitHub and website deployment basics</li>
                                 </ul>
                                 <div className="mt-8">
-                                    <span className="inline-flex rounded-full bg-amber-50 px-3 py-1.5 text-xs font-semibold text-amber-800">
+                                    <button
+                                        type="button"
+                                        disabled
+                                        className="inline-flex cursor-not-allowed items-center justify-center rounded-lg bg-amber-100 px-5 py-3 text-sm font-semibold text-amber-900"
+                                    >
                                         Registration details coming soon
-                                    </span>
+                                    </button>
                                 </div>
                             </div>
                         </div>
@@ -375,6 +379,33 @@ export default function EventsPage() {
                         </div>
                         <p className="mt-6 font-semibold text-gray-900">
                             No previous programming experience is required.
+                        </p>
+                    </section>
+
+                    <section className="mt-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
+                        <h2 className="text-2xl font-bold text-gray-900">
+                            About the Instructor
+                        </h2>
+
+                        <p className="mt-4 text-lg font-semibold leading-7 text-gray-800">
+                            Learn from an experienced software professional who
+                            understands both technology and practical business needs.
+                        </p>
+
+                        <p className="mt-4 max-w-4xl leading-7 text-gray-600">
+                            I have nearly <strong className="font-semibold text-gray-900">20 years of experience in software development</strong>,
+                            with a strong background in C#, .NET, ASP.NET Core, SQL Server,
+                            Web APIs and modern web application development.
+                        </p>
+
+                        <p className="mt-4 max-w-4xl leading-7 text-gray-600">
+                            Over the years, I have worked on building business applications,
+                            developing software solutions and understanding how technology
+                            can solve real-world business problems.
+                        </p>
+
+                        <p className="mt-4 max-w-4xl leading-7 text-gray-600">
+                            In recent years, I have also been working on AI-driven automation and application development, integrating AI capabilities into software solutions and business workflows to improve efficiency, streamline processes and solve practical business challenges.
                         </p>
                     </section>
                 </Container>
