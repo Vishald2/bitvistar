@@ -23,7 +23,7 @@ export default function ContactPage() {
                 </p>
 
                 <p className="text-lg">
-                    <span className="font-bold">Location:</span> Panipat, Haryana
+                    <span className="font-bold">Location:</span> Gurugram, Haryana
                 </p>
 
                 <a

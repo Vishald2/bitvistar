@@ -19,7 +19,7 @@ const services = [
 const contactInfo = [
     "info@bitvistar.com",
     "+91 9990972135",
-    "Panipat, Haryana",
+    "Gurugram, Haryana",
 ];
 
 export default function Footer() {
