@@ -63,7 +63,7 @@ export default function EventsPage() {
                                         disabled
                                         className="inline-flex cursor-not-allowed items-center justify-center rounded-lg bg-amber-100 px-5 py-3 text-sm font-semibold text-amber-900"
                                     >
-                                        Registration details coming soon
+                                        Registration for Rs. 99 only
                                     </button>
                                 </div>
                             </div>
