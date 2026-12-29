@@ -5,8 +5,8 @@ const footerGroups = [
     {
         title: "Explore",
         links: [
-            { label: "Upcoming Workshops", href: "/events#upcoming" },
-            { label: "Past Events", href: "/events#past" },
+            { label: "Upcoming Workshops", href: "/you-can-code#upcoming" },
+            { label: "Past Events", href: "/you-can-code#past" },
             { label: "Contact Us", href: "/contact" },
         ],
     },
@@ -14,7 +14,7 @@ const footerGroups = [
         title: "Information",
         links: [
             { label: "About the Instructor", href: "/about" },
-            { label: "FAQs", href: "/events#faqs" },
+            { label: "FAQs", href: "/you-can-code#faqs" },
             { label: "Refund Policy", href: "/refund-policy" },
         ],
     },
