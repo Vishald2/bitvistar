@@ -70,10 +70,13 @@ export default function EventsPage() {
                         </div>
                     </article>
 
-                    <section className="mt-10 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
-                        <h2 className="text-2xl font-bold text-gray-900">
-                            Who Is This Workshop For?
-                        </h2>
+                    <details className="workshop-accordion mt-10 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
+                        <summary className="flex cursor-pointer items-center justify-between gap-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
+                            <h2 className="text-base font-bold text-gray-900 sm:text-lg">
+                                Who Is This Workshop For?
+                            </h2>
+                            <span aria-hidden="true" className="accordion-indicator shrink-0 text-3xl font-normal leading-none text-blue-700" />
+                        </summary>
                         <p className="mt-4 max-w-4xl leading-7 text-gray-600">
                             This workshop is designed for anyone who wants to understand
                             how AI can help create a professional business website without
@@ -110,10 +113,13 @@ export default function EventsPage() {
                             </li>
                         </ul>
 
-                        <div className="mt-10 border-t border-gray-200 pt-8">
-                            <h3 className="text-xl font-bold text-gray-900">
-                                What Will We Create in This Workshop?
-                            </h3>
+                        <details className="workshop-accordion mt-10 border-t border-gray-200 pt-8">
+                            <summary className="flex cursor-pointer items-center justify-between gap-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
+                                <h3 className="text-sm font-bold text-gray-900 sm:text-base">
+                                    What Will We Create in This Workshop?
+                                </h3>
+                                <span aria-hidden="true" className="accordion-indicator shrink-0 text-3xl font-normal leading-none text-blue-700" />
+                            </summary>
                             <p className="mt-3 max-w-4xl leading-7 text-gray-600">
                                 Together, we will create a practical, reusable website for
                                 a sample business, with the key sections small businesses
@@ -135,7 +141,7 @@ export default function EventsPage() {
                                 customise these sections, improve the website code and
                                 publish the finished website online.
                             </p>
-                        </div>
+                        </details>
 
                         <p className="mt-8 rounded-xl bg-blue-50 p-4 font-semibold leading-7 text-blue-900">
                             You don&apos;t need programming experience. You just need a
@@ -152,12 +158,28 @@ export default function EventsPage() {
                                 and customisation are not included.
                             </p>
                         </div>
-                    </section>
+                    </details>
 
-                    <section className="mt-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
-                        <h2 className="text-2xl font-bold text-gray-900">
-                            What Will You Be Able to Do After This Workshop?
-                        </h2>
+                    <details className="workshop-accordion mt-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
+                        <summary className="flex cursor-pointer items-center justify-between gap-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
+                            <h2 className="text-base font-bold text-gray-900 sm:text-lg">
+                                What Is the Refund Policy?
+                            </h2>
+                            <span aria-hidden="true" className="accordion-indicator shrink-0 text-3xl font-normal leading-none text-blue-700" />
+                        </summary>
+                        <p className="mt-4 max-w-4xl leading-7 text-gray-600">
+                            All workshop fees are non-refundable. Please review the
+                            workshop details and requirements before registering.
+                        </p>
+                    </details>
+
+                    <details className="workshop-accordion mt-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
+                        <summary className="flex cursor-pointer items-center justify-between gap-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
+                            <h2 className="text-base font-bold text-gray-900 sm:text-lg">
+                                What Will You Be Able to Do After This Workshop?
+                            </h2>
+                            <span aria-hidden="true" className="accordion-indicator shrink-0 text-3xl font-normal leading-none text-blue-700" />
+                        </summary>
                         <p className="mt-4 leading-7 text-gray-600">
                             By the end of this hands-on workshop, you will be able to:
                         </p>
@@ -207,12 +229,15 @@ export default function EventsPage() {
                             You don&apos;t need to become a programmer to start building
                             websites. You need to learn how to work effectively with AI.
                         </p>
-                    </section>
+                    </details>
 
-                    <section className="mt-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
-                        <h2 className="text-2xl font-bold text-gray-900">
-                            What This Workshop Is NOT
-                        </h2>
+                    <details className="workshop-accordion mt-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
+                        <summary className="flex cursor-pointer items-center justify-between gap-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
+                            <h2 className="text-base font-bold text-gray-900 sm:text-lg">
+                                What This Workshop Is NOT
+                            </h2>
+                            <span aria-hidden="true" className="accordion-indicator shrink-0 text-3xl font-normal leading-none text-blue-700" />
+                        </summary>
                         <p className="mt-4 leading-7 text-gray-600">
                             To help you make an informed decision, here are a few things
                             this workshop does not cover:
@@ -259,12 +284,15 @@ export default function EventsPage() {
                                 website, even if you have never written a line of code.
                             </p>
                         </div>
-                    </section>
+                    </details>
 
-                    <section className="mt-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
-                        <h2 className="text-2xl font-bold text-gray-900">
-                            Technical Requirements &amp; Pre-Workshop Checklist
-                        </h2>
+                    <details className="workshop-accordion mt-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
+                        <summary className="flex cursor-pointer items-center justify-between gap-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
+                            <h2 className="text-base font-bold text-gray-900 sm:text-lg">
+                                Technical Requirements &amp; Pre-Workshop Checklist
+                            </h2>
+                            <span aria-hidden="true" className="accordion-indicator shrink-0 text-3xl font-normal leading-none text-blue-700" />
+                        </summary>
                         <p className="mt-4 max-w-4xl leading-7 text-gray-600">
                             This is a hands-on workshop. We will guide you through the
                             software installation and account setup process during the
@@ -380,7 +408,7 @@ export default function EventsPage() {
                         <p className="mt-6 font-semibold text-gray-900">
                             No previous programming experience is required.
                         </p>
-                    </section>
+                    </details>
 
                     <section className="mt-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
                         <h2 className="text-2xl font-bold text-gray-900">

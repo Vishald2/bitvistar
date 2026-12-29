@@ -1,10 +1,13 @@
+/* Load Tailwind utilities and component styles. */
 @import "tailwindcss";
 
+/* Site-wide color tokens used by the Tailwind theme below. */
 :root {
   --background: #ffffff;
   --foreground: #171717;
 }
 
+/* Expose the CSS variables and app fonts as Tailwind theme values. */
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -12,6 +15,7 @@
   --font-mono: var(--font-geist-mono);
 }
 
+/* Use dark browser preference colors when the page opts into them. */
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
@@ -19,9 +23,42 @@
   }
 }
 
+/* Default page background, text color, and font stack. */
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Hide the browser's disclosure marker so the custom + / − indicator is used. */
+.workshop-accordion > summary {
+  list-style: none;
+}
+
+.workshop-accordion > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Show + while collapsed and − while the accordion is expanded. */
+.workshop-accordion > summary .accordion-indicator::before {
+  content: "+";
+}
+
+.workshop-accordion[open] > summary .accordion-indicator::before {
+  content: "−";
+}
+
+/* Keep collapsed workshop accordions shorter than their expanded content. */
+.workshop-accordion:not([open]) {
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+
+/* Add a little more vertical room for collapsed accordions on larger screens. */
+@media (min-width: 640px) {
+  .workshop-accordion:not([open]) {
+    padding-top: 0.8rem;
+    padding-bottom: 0.8rem;
+  }
 }
 
