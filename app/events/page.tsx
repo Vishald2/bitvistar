@@ -43,9 +43,9 @@ export default function EventsPage() {
                                 <p className="text-sm font-semibold uppercase tracking-wider text-blue-600">
                                     Featured workshop
                                 </p>
-                                <h4 className="mt-3 text-2xl font-bold text-gray-900">
+                                <h5 className="mt-3 text-2xl font-bold text-gray-900">
                                     Create a website with the help of AI
-                                </h4>
+                                </h5>
                                 <p className="mt-4 leading-7 text-gray-600">
                                     Learn the workflow of using an AI coding assistant
                                     to generate, customise, test and publish a reusable
