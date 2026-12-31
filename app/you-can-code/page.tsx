@@ -164,19 +164,6 @@ export default function EventsPage() {
                     <details className="workshop-accordion mt-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
                         <summary className="flex cursor-pointer items-center justify-between gap-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
                             <h2 className="text-base font-bold text-gray-900 sm:text-lg">
-                                What Is the Refund Policy?
-                            </h2>
-                            <span aria-hidden="true" className="accordion-indicator shrink-0 text-3xl font-normal leading-none text-blue-700" />
-                        </summary>
-                        <p className="mt-4 max-w-4xl leading-7 text-gray-600">
-                            All workshop fees are non-refundable. Please review the
-                            workshop details and requirements before registering.
-                        </p>
-                    </details>
-
-                    <details className="workshop-accordion mt-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
-                        <summary className="flex cursor-pointer items-center justify-between gap-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
-                            <h2 className="text-base font-bold text-gray-900 sm:text-lg">
                                 What Will You Be Able to Do After This Workshop?
                             </h2>
                             <span aria-hidden="true" className="accordion-indicator shrink-0 text-3xl font-normal leading-none text-blue-700" />
@@ -408,6 +395,33 @@ export default function EventsPage() {
                         </div>
                         <p className="mt-6 font-semibold text-gray-900">
                             No previous programming experience is required.
+                        </p>
+                    </details>
+
+                    <details className="workshop-accordion mt-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
+                        <summary className="flex cursor-pointer items-center justify-between gap-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
+                            <h2 className="text-base font-bold text-gray-900 sm:text-lg">
+                                What Is the Refund Policy?
+                            </h2>
+                            <span aria-hidden="true" className="accordion-indicator shrink-0 text-3xl font-normal leading-none text-blue-700" />
+                        </summary>
+                        <p className="mt-4 max-w-4xl leading-7 text-gray-600">
+                            All workshop fees are non-refundable. Please review the
+                            workshop details and requirements before registering.
+                        </p>
+                    </details>
+
+                    <details className="workshop-accordion mt-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
+                        <summary className="flex cursor-pointer items-center justify-between gap-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
+                            <h2 className="text-base font-bold text-gray-900 sm:text-lg">
+                                Workshop Format
+                            </h2>
+                            <span aria-hidden="true" className="accordion-indicator shrink-0 text-3xl font-normal leading-none text-blue-700" />
+                        </summary>
+                        <p className="mt-4 max-w-4xl leading-7 text-gray-600">
+                            This is a live, online workshop conducted on Google Meet.
+                            Join from your laptop or desktop and follow along as we build
+                            the sample business website together.
                         </p>
                     </details>
 
