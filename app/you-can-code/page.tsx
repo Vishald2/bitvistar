@@ -58,13 +58,14 @@ export default function EventsPage() {
                                     <li>• GitHub and website deployment basics</li>
                                 </ul>
                                 <div className="mt-8">
-                                    <button
-                                        type="button"
-                                        disabled
-                                        className="inline-flex cursor-not-allowed items-center justify-center rounded-lg bg-amber-100 px-5 py-3 text-sm font-semibold text-amber-900"
+                                    <a
+                                        href="https://superprofile.bio/e/you-can-code-your-own-website"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="inline-flex items-center justify-center rounded-lg bg-amber-500 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-amber-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600"
                                     >
                                         Registration for Rs. 99 only
-                                    </button>
+                                    </a>
                                 </div>
                             </div>
                         </div>
