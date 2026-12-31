@@ -425,6 +425,19 @@ export default function EventsPage() {
                         </p>
                     </details>
 
+                    <details className="workshop-accordion mt-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
+                        <summary className="flex cursor-pointer items-center justify-between gap-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
+                            <h2 className="text-base font-bold text-gray-900 sm:text-lg">
+                                Workshop Language
+                            </h2>
+                            <span aria-hidden="true" className="accordion-indicator shrink-0 text-3xl font-normal leading-none text-blue-700" />
+                        </summary>
+                        <p className="mt-4 max-w-4xl leading-7 text-gray-600">
+                            The workshop will be conducted in a mix of Hindi and English
+                            to make the explanations and hands-on guidance easy to follow.
+                        </p>
+                    </details>
+
                     <section className="mt-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
                         <h2 className="text-2xl font-bold text-gray-900">
                             About the Instructor
