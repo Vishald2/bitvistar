@@ -53,6 +53,12 @@ export default function EventsPage() {
                                     <li>• GitHub and website deployment basics</li>
                                 </ul>
                                 <div className="mt-8">
+                                    <p className="mb-3 font-semibold text-gray-800">
+                                       Date: 3rd Jan 2027
+                                    </p>
+                                    <p className="mb-3 font-semibold text-gray-800">
+                                       Time: 10 AM to 1 PM
+                                    </p>
                                     <a
                                         href="https://superprofile.bio/e/you-can-code-your-own-website"
                                         target="_blank"
