@@ -22,21 +22,16 @@ export default function EventsPage() {
 
                     <article className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
                         <div className="grid md:grid-cols-[1.05fr_1fr]">
-                            <div className="flex min-h-72 flex-col justify-between bg-gradient-to-br from-blue-700 via-indigo-700 to-slate-900 p-8 text-white sm:p-10">
-                                <div>
-                                    <span className="inline-flex rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs font-semibold tracking-wide">
-                                        HANDS-ON ONLINE WORKSHOP
-                                    </span>
-                                    <h3 className="mt-8 max-w-md text-3xl font-bold leading-tight sm:text-4xl">
-                                        Yes, You Can Code!
-                                    </h3>
-                                    <p className="mt-3 max-w-md text-lg text-blue-100">
-                                        Build Your Own Business Website Using AI
-                                    </p>
-                                </div>
-                                <p className="mt-10 text-sm text-blue-100">
-                                    No prior programming experience required.
-                                </p>
+                            <div className="relative aspect-video overflow-hidden bg-gradient-to-br from-blue-700 via-indigo-700 to-slate-900 md:aspect-auto md:min-h-72">
+                                <iframe
+                                    className="absolute inset-0 h-full w-full"
+                                    src="https://www.youtube-nocookie.com/embed/jXt8jan9APQ"
+                                    title="You Can Code workshop video"
+                                    loading="lazy"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerPolicy="strict-origin-when-cross-origin"
+                                    allowFullScreen
+                                />
                             </div>
 
                             <div className="flex flex-col justify-center p-8 sm:p-10">
